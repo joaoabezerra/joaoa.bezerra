@@ -9,3 +9,5 @@ Curso Análise e Desenvolvimento de Sistemas no CESAR, Sou estudante de Teste de
 - Jira para gestão de testes
 - Python/Django
 - Desenvolvimento Web com HTML/CSS/JS
+
+[ LINKEDIN ] : https://www.linkedin.com/in/jo%C3%A3o-antonio-bezerra-a3067a3ab/edit/intro/
